@@ -121,7 +121,7 @@ partial-json-parser==0.2.1.1.post5
 pathspec==0.12.1
 Pebble==5.1.0
 peft==0.14.0
-pillow==11.1.0
+pillow==12.1.1
 pluggy==1.5.0
 prometheus-fastapi-instrumentator==7.0.2
 prometheus_client==0.21.1
