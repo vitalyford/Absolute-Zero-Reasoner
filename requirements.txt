@@ -195,6 +195,6 @@ watchfiles==1.0.4
 websockets==15.0.1
 wget==3.2
 xformers==0.0.28.post3
-xgrammar==0.1.11
+xgrammar==0.1.32
 xxhash==3.5.0
 yarl==1.18.3
